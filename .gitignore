@@ -1,0 +1,13 @@
+.idea
+.venv
+.python-version
+__pycache__/
+*.pyc
+*.pyo
+*.env
+.env
+*.db
+*.sqlite3
+*.log
+task_description.txt
+lesson.txt
